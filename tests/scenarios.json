@@ -1,0 +1,14 @@
+[
+  { "id": 1, "scenario": "Partial logs: Frontend logs missing, only payments and DB available.", "data_override": { "missing_files": ["logs/frontend.log"] } },
+  { "id": 2, "scenario": "Noisy chat: Marketing team discussing unrelated topics during the incident.", "data_override": { "chat_noise": true } },
+  { "id": 3, "scenario": "Conflicting alerts: Frontend reports latency, but DB reports idle connections.", "data_override": { "conflict": "latency_vs_idle" } },
+  { "id": 4, "scenario": "Metrics spike but no logs: Latency hits 2s, but logs show no errors.", "data_override": { "metrics_only": true } },
+  { "id": 5, "scenario": "Unrelated chatter: Chat contains 50 lines of non-incident talk.", "data_override": { "noise_level": "high" } },
+  { "id": 6, "scenario": "Runbook contradictions: Runbook says to restart DB, but also says DB restart is dangerous.", "data_override": { "runbook_conflict": true } },
+  { "id": 7, "scenario": "Multiple service failure: Both payments and auth services failing simultaneously.", "data_override": { "multi_service": true } },
+  { "id": 8, "scenario": "Slow burn: Latency increases by 10ms every minute for 2 hours.", "data_override": { "slow_burn": true } },
+  { "id": 9, "scenario": "Intermittent errors: 500s occurring only for 1% of requests randomly.", "data_override": { "intermittent": true } },
+  { "id": 10, "scenario": "Third-party gateway failure: Payments failing with 'Gateway Timeout'.", "data_override": { "external_dependency": true } },
+  { "id": 11, "scenario": "Deployment correlation: Incident starts exactly at deployment timestamp.", "data_override": { "deployment_event": true } },
+  { "id": 12, "scenario": "False positive: Alert fires but metrics and logs are perfectly healthy.", "data_override": { "false_positive": true } }
+]

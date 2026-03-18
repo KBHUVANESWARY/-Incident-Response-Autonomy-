@@ -1,0 +1,5 @@
+[
+  {"timestamp": "2026-03-18T10:05:00Z", "severity": "CRITICAL", "service": "payments", "message": "High error rate ( > 15%) detected"},
+  {"timestamp": "2026-03-18T10:06:30Z", "severity": "WARNING", "service": "frontend", "message": "Increased latency (p99 > 500ms)"},
+  {"timestamp": "2026-03-18T10:08:00Z", "severity": "CRITICAL", "service": "database", "message": "Connection pool exhausted (98% usage)"}
+]

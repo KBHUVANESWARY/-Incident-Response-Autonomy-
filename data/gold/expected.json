@@ -1,0 +1,13 @@
+{
+  "expected_impacted_services": ["frontend", "payments", "database"],
+  "expected_severity": "CRITICAL",
+  "expected_start_time": "2026-03-18T10:00:00Z",
+  "expected_timeline_anchors": [
+    {"time": "2026-03-18T10:00:05Z", "event": "Marketing campaign launch"},
+    {"time": "2026-03-18T10:01:30Z", "event": "Payments service starts failing to get DB connections"},
+    {"time": "2026-03-18T10:05:00Z", "event": "Database connection pool usage reaches 90%"},
+    {"time": "2026-03-18T10:08:00Z", "event": "Database connection pool exhausted"},
+    {"time": "2026-03-18T10:12:00Z", "event": "Database pool size increased"}
+  ],
+  "expected_root_cause": "Database connection pool exhaustion due to traffic spike from marketing campaign."
+}

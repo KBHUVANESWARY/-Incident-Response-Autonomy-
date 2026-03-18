@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel AI: Incident Response Autonomy",
+  "description": "An agentic AI system for autonomous incident response, root-cause analysis, and evidence-based reporting.",
+  "requestFramePermissions": []
+}

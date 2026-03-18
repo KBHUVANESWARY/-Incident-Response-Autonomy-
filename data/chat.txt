@@ -1,0 +1,9 @@
+[10:00:05] @marketing: Just launched the "Spring Sale" campaign! 🚀
+[10:02:15] @oncall-frontend: Seeing some latency spikes on /checkout. Investigating.
+[10:03:45] @oncall-payments: Payments service is reporting 500s. Checking logs.
+[10:05:10] @oncall-frontend: Frontend is seeing 500s from payments.
+[10:06:30] @oncall-payments: Looks like we're failing to get DB connections.
+[10:08:15] @oncall-db: DB connection pool is maxed out. 200/200 connections in use.
+[10:10:00] @oncall-payments: We need to increase the pool size or throttle the frontend.
+[10:12:00] @oncall-db: Increasing pool size to 400. Stand by.
+[10:15:00] @oncall-payments: Errors are subsiding. Latency returning to normal.
